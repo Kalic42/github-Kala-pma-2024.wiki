@@ -1,34 +1,34 @@
-Semestrální práce – fitness aplikace: „Stronger Me“
+# Semestrální práce – fitness aplikace: „Stronger Me“
 
 Aplikace slouží uživateli k započetí jeho/jí fitness cesty. Každý den si uživatel zvolí obtížnost cvičení podle které se mu náhodně vygeneruje plán cviků na daný den. V průběhu cvičení si uživatel pomocí checkboxů zaznamenává které cviky již splnil, jakmile splní všechny cviky může stisknout tlačítko „Splněno“ a tím si progress uložit do kalendáře. V případě nesplnění všech cviků stiskne tlačítko „Nesplněno“ což se také propíše do kalendáře. 
 Má aplikace má pomoct začátečníkům ve fitness světě se cvičením a zároveň i přípravou na případný přesun do velkých posiloven.
 
-MainActivity
+## MainActivity
 Tato aktivita slouží jako úvodní obrazovka aplikace StrongerMe. Obsahuje uvítací zprávu a tlačítko pro přechod do hlavní funkční části aplikace – kalendáře.
-Layout activity_main.xml
+### Layout activity_main.xml
 Layout je definován pomocí RelativeLayout, což umožňuje umístění prvků relativně vůči sobě.
 - ImageView (strongImage) – Zobrazuje obrázek aplikace (strong.png), umístěný na střed obrazovky.
 - TextView (welcomeText) – Uvítací text "Vítejte v StrongerMe!", 
 - Button (btnStart) – Tlačítko s textem "Začněte svoji proměnu!", 
-Funkcionalita v MainActivity
+### Funkcionalita v MainActivity
 1.	Inicializace layoutu
 - Po spuštění aplikace se nastaví obsah obrazovky na activity_main.xml.
 2.	Nastavení posluchače pro tlačítko
 - btnStart je získáno pomocí findViewById a nastavuje se mu setOnClickListener(), který:
 - Vytvoří Intent pro přechod do CalendarActivity.
 Po kliknutí na tlačítko se uživatel dostane do hlavní části aplikace – kalendáře.
-CalendarActivity
+## CalendarActivity
 Tato aktivita slouží jako hlavní rozcestník aplikace StrongerMe, kde uživatel může sledovat svůj tréninkový plán a zaznamenávat svůj pokrok. Umožňuje:
-•	Kontrolu, zda bylo cvičení pro daný den splněno a sledování stavu předchozích dnů
-•	Zahájení cvičení.
-•	Zobrazení uživatelských informací.
+- Kontrolu, zda bylo cvičení pro daný den splněno a sledování stavu předchozích dnů
+- Zahájení cvičení.
+- Zobrazení uživatelských informací.
 
-Layout activity_calendar.xml
+### Layout activity_calendar.xml
 Layout je definován pomocí RelativeLayout a obsahuje následující prvky:
-•	CalendarView (calendarView) – Zobrazuje kalendář, ve kterém uživatel vidí svůj progress
-•	TextView (statusTextView) – Zobrazuje stav cvičení pro vybraný den (Splněno/Nesplněno).
-•	Button (btnStartExercise) – Tlačítko pro zahájení cvičení, umístěné pod kalendářem.
-•	Button (btnShowUserInfo) – Tlačítko v pravém horním rohu pro zobrazení uživatelských informací formou popup menu.
+- CalendarView (calendarView) – Zobrazuje kalendář, ve kterém uživatel vidí svůj progress
+- TextView (statusTextView) – Zobrazuje stav cvičení pro vybraný den (Splněno/Nesplněno).
+- Button (btnStartExercise) – Tlačítko pro zahájení cvičení, umístěné pod kalendářem.
+- Button (btnShowUserInfo) – Tlačítko v pravém horním rohu pro zobrazení uživatelských informací formou popup menu.
 
 Funkcionalita v CalendarActivity
 Kontrola registrace
