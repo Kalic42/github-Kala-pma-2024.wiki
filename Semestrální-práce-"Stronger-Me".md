@@ -12,10 +12,10 @@ Layout je definován pomocí RelativeLayout, což umožňuje umístění prvků 
 - Button (btnStart) – Tlačítko s textem "Začněte svoji proměnu!", 
 Funkcionalita v MainActivity
 1.	Inicializace layoutu
-o	Po spuštění aplikace se nastaví obsah obrazovky na activity_main.xml.
+- Po spuštění aplikace se nastaví obsah obrazovky na activity_main.xml.
 2.	Nastavení posluchače pro tlačítko
-o	btnStart je získáno pomocí findViewById a nastavuje se mu setOnClickListener(), který:
-	Vytvoří Intent pro přechod do CalendarActivity.
+- btnStart je získáno pomocí findViewById a nastavuje se mu setOnClickListener(), který:
+- Vytvoří Intent pro přechod do CalendarActivity.
 Po kliknutí na tlačítko se uživatel dostane do hlavní části aplikace – kalendáře.
 CalendarActivity
 Tato aktivita slouží jako hlavní rozcestník aplikace StrongerMe, kde uživatel může sledovat svůj tréninkový plán a zaznamenávat svůj pokrok. Umožňuje:
