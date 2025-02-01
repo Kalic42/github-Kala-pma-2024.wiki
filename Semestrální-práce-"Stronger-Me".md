@@ -7,9 +7,9 @@ MainActivity
 Tato aktivita slouží jako úvodní obrazovka aplikace StrongerMe. Obsahuje uvítací zprávu a tlačítko pro přechod do hlavní funkční části aplikace – kalendáře.
 Layout activity_main.xml
 Layout je definován pomocí RelativeLayout, což umožňuje umístění prvků relativně vůči sobě.
-•	ImageView (strongImage) – Zobrazuje obrázek aplikace (strong.png), umístěný na střed obrazovky.
-•	TextView (welcomeText) – Uvítací text "Vítejte v StrongerMe!", 
-•	Button (btnStart) – Tlačítko s textem "Začněte svoji proměnu!", 
+- ImageView (strongImage) – Zobrazuje obrázek aplikace (strong.png), umístěný na střed obrazovky.
+- TextView (welcomeText) – Uvítací text "Vítejte v StrongerMe!", 
+- Button (btnStart) – Tlačítko s textem "Začněte svoji proměnu!", 
 Funkcionalita v MainActivity
 1.	Inicializace layoutu
 o	Po spuštění aplikace se nastaví obsah obrazovky na activity_main.xml.
